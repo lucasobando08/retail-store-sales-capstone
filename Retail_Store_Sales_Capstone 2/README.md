@@ -1,6 +1,6 @@
 # Retail Store Sales Capstone
 
-**Video presentation link:** ADD YOUR PUBLIC YOUTUBE VIDEO LINK HERE BEFORE SUBMITTING.
+**Video presentation link:** https://youtu.be/IGAdeYyn6Ss
 
 ## Project overview
 This project analyzes retail store sales for 2025 using Python. It cleans the raw data, calculates revenue, answers five business questions, and saves five charts.
@@ -34,4 +34,4 @@ The script parses dates and numeric columns, removes dollar signs from prices, s
 - Highest-revenue month: 2025-12 ($210,775.29)
 - Most units sold: Office Supplies (6,800 units)
 
-**Before submitting:** replace the video placeholder above with your actual public YouTube link and verify that your instructor accepts the documented cleaning rules.
+
