@@ -1,0 +1,9 @@
+DATA QUALITY NOTES
+Original rows: 5000
+Rows retained after cleaning: 4640
+Rows excluded: 360
+Missing dates in source: 17
+Missing regions in source: 134
+Missing quantities in source: 107
+Quantity zero or below (source): 24
+Quantity over 100 (source): 3
