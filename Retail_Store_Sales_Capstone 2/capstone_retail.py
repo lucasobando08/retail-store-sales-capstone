@@ -1,13 +1,10 @@
 """
-Python for Business Capstone: Retail Store Sales
-Run from the project root with: python capstone_retail.py
-
-Required packages:
-    pandas
-    matplotlib
-
-This program loads the raw CSV, cleans it, answers five business questions,
-and saves five charts in the charts/ folder.
+ISM2411 Capstone — Retail sales Analysis
+Author: Lucas Obando
+Date:   12/06/2026
+Which product category generates the most revenue?
+which region generates the most revenue
+which customer segment generates the most revenue?
 """
 from pathlib import Path
 import pandas as pd
